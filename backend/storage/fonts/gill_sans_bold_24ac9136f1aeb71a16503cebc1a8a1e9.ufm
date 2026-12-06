@@ -1,0 +1,1633 @@
+StartFontMetrics 4.1
+Notice Converted by PHP-font-lib
+Comment https://github.com/dompdf/php-font-lib
+EncodingScheme FontSpecific
+Copyright 䑩杩瑩穥搠摡瑡⁣潰祲楧桴₩‱㤹ㄭ㈰〱⁁杦愠䵯湯瑹灥⁃潲灯牡瑩潮⸠䅬氠物杨瑳⁲敳敲癥搮?
+FontName 䝩汬⁓慮?
+FontSubfamily 䉯汤
+UniqueID 䝩汬⁓慮猠䉯汤㬠ㄶ⸰搱攱㬠㈰㈰ⴰ㜭〶
+FullName 䝩汬⁓慮猠䉯汤
+Version ㈲⸰搲攱
+PostScriptName 䝩汬卡湳ⵂ潬?
+Trademark 䝩汬⁓慮玪⁩猠愠瑲慤敭慲欠潦⁔桥⁍潮潴祰攠䍯牰潲慴楯渮⁒敧楳瑥牥搠楮⁴桥⁕⹓⸠偡瑥湴⁡湤⁔牡摥浡牫⁏晦楣攠慮搠浡礠扥⁲敧楳瑥牥搠楮⁣敲瑡楮⁪畲楳摩捴楯湳
+FontVendorURL 桴瑰㨯⽷睷⹡杦慭潮潴祰攮捯?
+FontDesignerURL 桴瑰㨯⽷睷⹡杦慭潮潴祰攮捯洯桴浬⽤敳楧湥爯摥獟楮摥砮桴浬
+Weight Bold
+ItalicAngle 0
+IsFixedPitch false
+UnderlineThickness 50
+UnderlinePosition -75
+FontHeightOffset 0
+Ascender 923
+Descender -235
+FontBBox -574 -411 1797 1131
+StartCharMetrics 969
+U 0 ; WX 0 ; N NULL ; G 1
+U 8 ; WX 0 ; N NULL ; G 1
+U 9 ; WX 297 ; N CR ; G 2
+U 10 ; WX 297 ; N CR ; G 2
+U 13 ; WX 297 ; N CR ; G 2
+U 29 ; WX 0 ; N NULL ; G 1
+U 32 ; WX 297 ; N space ; G 3
+U 33 ; WX 302 ; N exclam ; G 5
+U 34 ; WX 500 ; N quotedbl ; G 6
+U 35 ; WX 667 ; N numbersign ; G 7
+U 36 ; WX 625 ; N dollar ; G 8
+U 37 ; WX 802 ; N percent ; G 9
+U 38 ; WX 823 ; N ampersand ; G 10
+U 39 ; WX 278 ; N quotesingle ; G 11
+U 40 ; WX 385 ; N parenleft ; G 12
+U 41 ; WX 385 ; N parenright ; G 13
+U 42 ; WX 563 ; N asterisk ; G 14
+U 43 ; WX 667 ; N plus ; G 15
+U 44 ; WX 302 ; N comma ; G 16
+U 45 ; WX 490 ; N hyphen ; G 17
+U 46 ; WX 281 ; N period ; G 18
+U 47 ; WX 529 ; N slash ; G 19
+U 48 ; WX 594 ; N zero ; G 20
+U 49 ; WX 594 ; N one ; G 21
+U 50 ; WX 594 ; N two ; G 22
+U 51 ; WX 594 ; N three ; G 23
+U 52 ; WX 594 ; N four ; G 24
+U 53 ; WX 594 ; N five ; G 25
+U 54 ; WX 594 ; N six ; G 26
+U 55 ; WX 594 ; N seven ; G 27
+U 56 ; WX 594 ; N eight ; G 28
+U 57 ; WX 594 ; N nine ; G 29
+U 58 ; WX 281 ; N colon ; G 30
+U 59 ; WX 302 ; N semicolon ; G 31
+U 60 ; WX 667 ; N less ; G 32
+U 61 ; WX 667 ; N equal ; G 33
+U 62 ; WX 667 ; N greater ; G 34
+U 63 ; WX 385 ; N question ; G 35
+U 64 ; WX 961 ; N at ; G 36
+U 65 ; WX 833 ; N A ; G 37
+U 66 ; WX 749 ; N B ; G 38
+U 67 ; WX 743 ; N C ; G 39
+U 68 ; WX 822 ; N D ; G 40
+U 69 ; WX 647 ; N E ; G 41
+U 70 ; WX 622 ; N F ; G 42
+U 71 ; WX 799 ; N G ; G 43
+U 72 ; WX 885 ; N H ; G 44
+U 73 ; WX 376 ; N I ; G 45
+U 74 ; WX 396 ; N J ; G 46
+U 75 ; WX 801 ; N K ; G 47
+U 76 ; WX 633 ; N L ; G 48
+U 77 ; WX 958 ; N M ; G 49
+U 78 ; WX 905 ; N N ; G 50
+U 79 ; WX 851 ; N O ; G 51
+U 80 ; WX 699 ; N P ; G 52
+U 81 ; WX 851 ; N Q ; G 53
+U 82 ; WX 748 ; N R ; G 54
+U 83 ; WX 612 ; N S ; G 55
+U 84 ; WX 768 ; N T ; G 56
+U 85 ; WX 865 ; N U ; G 57
+U 86 ; WX 755 ; N V ; G 58
+U 87 ; WX 1190 ; N W ; G 59
+U 88 ; WX 854 ; N X ; G 60
+U 89 ; WX 751 ; N Y ; G 61
+U 90 ; WX 729 ; N Z ; G 62
+U 91 ; WX 448 ; N bracketleft ; G 63
+U 92 ; WX 529 ; N backslash ; G 64
+U 93 ; WX 448 ; N bracketright ; G 65
+U 94 ; WX 660 ; N asciicircum ; G 66
+U 95 ; WX 500 ; N underscore ; G 67
+U 96 ; WX 333 ; N grave ; G 68
+U 97 ; WX 571 ; N a ; G 69
+U 98 ; WX 637 ; N b ; G 70
+U 99 ; WX 511 ; N c ; G 71
+U 100 ; WX 637 ; N d ; G 72
+U 101 ; WX 596 ; N e ; G 73
+U 102 ; WX 369 ; N f ; G 74
+U 103 ; WX 563 ; N g ; G 75
+U 104 ; WX 636 ; N h ; G 76
+U 105 ; WX 306 ; N i ; G 77
+U 106 ; WX 306 ; N j ; G 78
+U 107 ; WX 647 ; N k ; G 79
+U 108 ; WX 306 ; N l ; G 80
+U 109 ; WX 990 ; N m ; G 81
+U 110 ; WX 636 ; N n ; G 82
+U 111 ; WX 640 ; N o ; G 83
+U 112 ; WX 637 ; N p ; G 84
+U 113 ; WX 637 ; N q ; G 85
+U 114 ; WX 493 ; N r ; G 86
+U 115 ; WX 484 ; N s ; G 87
+U 116 ; WX 469 ; N t ; G 88
+U 117 ; WX 636 ; N u ; G 89
+U 118 ; WX 583 ; N v ; G 90
+U 119 ; WX 854 ; N w ; G 91
+U 120 ; WX 615 ; N x ; G 92
+U 121 ; WX 583 ; N y ; G 93
+U 122 ; WX 552 ; N z ; G 94
+U 123 ; WX 385 ; N braceleft ; G 95
+U 124 ; WX 292 ; N bar ; G 96
+U 125 ; WX 385 ; N braceright ; G 97
+U 126 ; WX 667 ; N asciitilde ; G 98
+U 160 ; WX 297 ; N nbspace ; G 223
+U 161 ; WX 302 ; N exclamdown ; G 162
+U 162 ; WX 521 ; N cent ; G 133
+U 163 ; WX 573 ; N sterling ; G 134
+U 164 ; WX 698 ; N currency ; G 249
+U 165 ; WX 751 ; N yen ; G 151
+U 166 ; WX 292 ; N brokenbar ; G 231
+U 167 ; WX 615 ; N section ; G 135
+U 168 ; WX 333 ; N dieresis ; G 143
+U 169 ; WX 802 ; N copyright ; G 140
+U 170 ; WX 375 ; N ordfeminine ; G 157
+U 171 ; WX 637 ; N guillemotleft ; G 167
+U 172 ; WX 667 ; N logicalnot ; G 163
+U 173 ; WX 490 ; N softhyphen ; G 232
+U 174 ; WX 802 ; N registered ; G 139
+U 175 ; WX 500 ; N macron ; G 233
+U 176 ; WX 399 ; N degree ; G 132
+U 177 ; WX 667 ; N plusminus ; G 148
+U 178 ; WX 354 ; N twosuperior ; G 242
+U 179 ; WX 354 ; N threesuperior ; G 243
+U 180 ; WX 333 ; N acute ; G 142
+U 181 ; WX 636 ; N mu ; G 220
+U 182 ; WX 583 ; N paragraph ; G 137
+U 183 ; WX 281 ; N periodcentered ; G 248
+U 184 ; WX 333 ; N cedilla ; G 216
+U 185 ; WX 354 ; N onesuperior ; G 241
+U 186 ; WX 406 ; N ordmasculine ; G 158
+U 187 ; WX 637 ; N guillemotright ; G 168
+U 188 ; WX 812 ; N onequarter ; G 245
+U 189 ; WX 812 ; N onehalf ; G 244
+U 190 ; WX 812 ; N threequarters ; G 246
+U 191 ; WX 385 ; N questiondown ; G 161
+U 192 ; WX 833 ; N Agrave ; G 170
+U 193 ; WX 833 ; N Aacute ; G 197
+U 194 ; WX 833 ; N Acircumflex ; G 195
+U 195 ; WX 833 ; N Atilde ; G 171
+U 196 ; WX 833 ; N Adieresis ; G 99
+U 197 ; WX 833 ; N Aring ; G 100
+U 198 ; WX 1113 ; N AE ; G 145
+U 199 ; WX 743 ; N Ccedilla ; G 101
+U 200 ; WX 647 ; N Egrave ; G 199
+U 201 ; WX 647 ; N Eacute ; G 102
+U 202 ; WX 647 ; N Ecircumflex ; G 196
+U 203 ; WX 647 ; N Edieresis ; G 198
+U 204 ; WX 376 ; N Igrave ; G 203
+U 205 ; WX 376 ; N Iacute ; G 200
+U 206 ; WX 376 ; N Icircumflex ; G 201
+U 207 ; WX 376 ; N Idieresis ; G 202
+U 208 ; WX 822 ; N Eth ; G 234
+U 209 ; WX 905 ; N Ntilde ; G 103
+U 210 ; WX 851 ; N Ograve ; G 206
+U 211 ; WX 851 ; N Oacute ; G 204
+U 212 ; WX 851 ; N Ocircumflex ; G 205
+U 213 ; WX 851 ; N Otilde ; G 172
+U 214 ; WX 851 ; N Odieresis ; G 104
+U 215 ; WX 667 ; N multiply ; G 240
+U 216 ; WX 851 ; N Oslash ; G 146
+U 217 ; WX 865 ; N Ugrave ; G 209
+U 218 ; WX 865 ; N Uacute ; G 207
+U 219 ; WX 865 ; N Ucircumflex ; G 208
+U 220 ; WX 865 ; N Udieresis ; G 105
+U 221 ; WX 751 ; N Yacute ; G 236
+U 222 ; WX 699 ; N Thorn ; G 238
+U 223 ; WX 661 ; N germandbls ; G 138
+U 224 ; WX 571 ; N agrave ; G 107
+U 225 ; WX 571 ; N aacute ; G 106
+U 226 ; WX 571 ; N acircumflex ; G 108
+U 227 ; WX 571 ; N atilde ; G 110
+U 228 ; WX 571 ; N adieresis ; G 109
+U 229 ; WX 571 ; N aring ; G 111
+U 230 ; WX 834 ; N ae ; G 159
+U 231 ; WX 511 ; N ccedilla ; G 112
+U 232 ; WX 596 ; N egrave ; G 114
+U 233 ; WX 596 ; N eacute ; G 113
+U 234 ; WX 596 ; N ecircumflex ; G 115
+U 235 ; WX 596 ; N edieresis ; G 116
+U 236 ; WX 306 ; N igrave ; G 118
+U 237 ; WX 306 ; N iacute ; G 117
+U 238 ; WX 306 ; N icircumflex ; G 119
+U 239 ; WX 306 ; N idieresis ; G 120
+U 240 ; WX 640 ; N eth ; G 235
+U 241 ; WX 636 ; N ntilde ; G 121
+U 242 ; WX 640 ; N ograve ; G 123
+U 243 ; WX 640 ; N oacute ; G 122
+U 244 ; WX 640 ; N ocircumflex ; G 124
+U 245 ; WX 640 ; N otilde ; G 126
+U 246 ; WX 640 ; N odieresis ; G 125
+U 247 ; WX 667 ; N divide ; G 181
+U 248 ; WX 640 ; N oslash ; G 160
+U 249 ; WX 636 ; N ugrave ; G 128
+U 250 ; WX 636 ; N uacute ; G 127
+U 251 ; WX 636 ; N ucircumflex ; G 129
+U 252 ; WX 636 ; N udieresis ; G 130
+U 253 ; WX 583 ; N yacute ; G 237
+U 254 ; WX 637 ; N thorn ; G 239
+U 255 ; WX 583 ; N ydieresis ; G 183
+U 256 ; WX 833 ; N Amacron ; G 851
+U 257 ; WX 571 ; N amacron ; G 852
+U 258 ; WX 833 ; N Abreve ; G 853
+U 259 ; WX 571 ; N abreve ; G 854
+U 260 ; WX 833 ; N Aogonek ; G 402
+U 261 ; WX 571 ; N aogonek ; G 403
+U 262 ; WX 743 ; N Cacute ; G 404
+U 263 ; WX 511 ; N cacute ; G 405
+U 264 ; WX 743 ; N Ccircumflex ; G 855
+U 265 ; WX 511 ; N ccircumflex ; G 856
+U 266 ; WX 743 ; N Cdotaccent ; G 857
+U 267 ; WX 511 ; N cdotaccent ; G 858
+U 268 ; WX 743 ; N Ccaron ; G 859
+U 269 ; WX 511 ; N ccaron ; G 860
+U 270 ; WX 822 ; N Dcaron ; G 861
+U 271 ; WX 939 ; N dcaron ; G 862
+U 272 ; WX 822 ; N Dcroat ; G 477
+U 274 ; WX 647 ; N Emacron ; G 863
+U 275 ; WX 596 ; N emacron ; G 864
+U 276 ; WX 647 ; N Ebreve ; G 865
+U 277 ; WX 596 ; N ebreve ; G 866
+U 278 ; WX 647 ; N Edotaccent ; G 867
+U 279 ; WX 596 ; N edotaccent ; G 868
+U 280 ; WX 647 ; N Eogonek ; G 406
+U 281 ; WX 596 ; N eogonek ; G 407
+U 282 ; WX 647 ; N Ecaron ; G 869
+U 283 ; WX 596 ; N ecaron ; G 870
+U 284 ; WX 799 ; N Gcircumflex ; G 871
+U 285 ; WX 563 ; N gcircumflex ; G 872
+U 286 ; WX 799 ; N Gbreve ; G 873
+U 287 ; WX 563 ; N gbreve ; G 874
+U 288 ; WX 799 ; N Gdotaccent ; G 875
+U 289 ; WX 563 ; N gdotaccent ; G 876
+U 290 ; WX 799 ; N Gcommaaccent ; G 877
+U 292 ; WX 885 ; N Hcircumflex ; G 878
+U 293 ; WX 636 ; N hcircumflex ; G 879
+U 296 ; WX 376 ; N Itilde ; G 880
+U 297 ; WX 306 ; N itilde ; G 881
+U 298 ; WX 376 ; N Imacron ; G 882
+U 299 ; WX 306 ; N imacron ; G 883
+U 300 ; WX 376 ; N Ibreve ; G 478
+U 301 ; WX 306 ; N ibreve ; G 479
+U 302 ; WX 376 ; N Iogonek ; G 884
+U 303 ; WX 306 ; N iogonek ; G 885
+U 304 ; WX 376 ; N Idot ; G 480
+U 305 ; WX 306 ; N dotlessi ; G 210
+U 306 ; WX 772 ; N IJ ; G 481
+U 307 ; WX 612 ; N ij ; G 482
+U 308 ; WX 396 ; N Jcircumflex ; G 483
+U 310 ; WX 801 ; N Kcommaaccent ; G 886
+U 311 ; WX 647 ; N kcommaaccent ; G 887
+U 313 ; WX 633 ; N Lacute ; G 888
+U 314 ; WX 306 ; N lacute ; G 889
+U 315 ; WX 633 ; N Lcommaaccent ; G 890
+U 316 ; WX 306 ; N lcommaaccent ; G 891
+U 317 ; WX 633 ; N Lcaron ; G 892
+U 318 ; WX 306 ; N lcaron ; G 893
+U 321 ; WX 633 ; N Lslash ; G 272
+U 322 ; WX 306 ; N lslash ; G 273
+U 323 ; WX 905 ; N Nacute ; G 408
+U 324 ; WX 636 ; N nacute ; G 409
+U 325 ; WX 905 ; N Ncommaaccent ; G 894
+U 326 ; WX 636 ; N ncedilla ; G 895
+U 327 ; WX 905 ; N Ncaron ; G 896
+U 328 ; WX 636 ; N ncaron ; G 897
+U 329 ; WX 938 ; N napostrophe ; G 484
+U 332 ; WX 851 ; N Omacron ; G 898
+U 333 ; WX 640 ; N omacron ; G 899
+U 334 ; WX 851 ; N Obreve ; G 900
+U 335 ; WX 640 ; N obreve ; G 901
+U 336 ; WX 851 ; N Ohungarumlaut ; G 902
+U 337 ; WX 640 ; N ohungarumlaut ; G 903
+U 338 ; WX 1083 ; N OE ; G 173
+U 339 ; WX 939 ; N oe ; G 174
+U 340 ; WX 748 ; N Racute ; G 904
+U 341 ; WX 493 ; N racute ; G 905
+U 342 ; WX 748 ; N Rcommaaccent ; G 906
+U 343 ; WX 493 ; N rcommaaccent ; G 907
+U 344 ; WX 748 ; N Rcaron ; G 908
+U 345 ; WX 493 ; N rcaron ; G 909
+U 346 ; WX 612 ; N Sacute ; G 410
+U 347 ; WX 484 ; N sacute ; G 411
+U 348 ; WX 612 ; N Scircumflex ; G 910
+U 349 ; WX 484 ; N scircumflex ; G 911
+U 350 ; WX 612 ; N Scedilla ; G 912
+U 351 ; WX 484 ; N scedilla ; G 913
+U 352 ; WX 612 ; N Scaron ; G 227
+U 353 ; WX 484 ; N scaron ; G 228
+U 354 ; WX 768 ; N Tcedilla ; G 914
+U 355 ; WX 469 ; N tcedilla ; G 915
+U 356 ; WX 768 ; N Tcaron ; G 916
+U 357 ; WX 771 ; N tcaron ; G 917
+U 360 ; WX 865 ; N Utilde ; G 918
+U 361 ; WX 636 ; N utilde ; G 919
+U 362 ; WX 865 ; N Umacron ; G 920
+U 363 ; WX 636 ; N umacron ; G 921
+U 364 ; WX 865 ; N Ubreve ; G 922
+U 365 ; WX 636 ; N ubreve ; G 923
+U 366 ; WX 865 ; N Uring ; G 924
+U 367 ; WX 636 ; N uring ; G 925
+U 368 ; WX 865 ; N Uhungarumlaut ; G 926
+U 369 ; WX 636 ; N uhungarumlaut ; G 927
+U 370 ; WX 865 ; N Uogonek ; G 928
+U 371 ; WX 636 ; N uogonek ; G 929
+U 372 ; WX 1190 ; N Wcircumflex ; G 930
+U 373 ; WX 854 ; N wcircumflex ; G 931
+U 374 ; WX 751 ; N Ycircumflex ; G 932
+U 375 ; WX 583 ; N ycircumflex ; G 933
+U 376 ; WX 751 ; N Ydieresis ; G 184
+U 377 ; WX 729 ; N Zacute ; G 412
+U 378 ; WX 552 ; N zacute ; G 413
+U 379 ; WX 729 ; N Zdotaccent ; G 414
+U 380 ; WX 552 ; N zdotaccent ; G 415
+U 381 ; WX 729 ; N Zcaron ; G 229
+U 382 ; WX 552 ; N zcaron ; G 230
+U 402 ; WX 594 ; N florin ; G 165
+U 448 ; WX 292 ; N clickdental ; G 435
+U 449 ; WX 584 ; N clicklateral ; G 436
+U 451 ; WX 302 ; N clickretroflex ; G 485
+U 452 ; WX 1551 ; N DZcaron ; G 486
+U 453 ; WX 1374 ; N Dzcaron ; G 487
+U 454 ; WX 1189 ; N dzcaron ; G 488
+U 455 ; WX 1029 ; N LJ ; G 489
+U 456 ; WX 939 ; N Lj ; G 490
+U 457 ; WX 612 ; N lj ; G 491
+U 458 ; WX 1301 ; N NJ ; G 492
+U 459 ; WX 1211 ; N Nj ; G 493
+U 460 ; WX 942 ; N nj ; G 494
+U 461 ; WX 833 ; N Acaron ; G 495
+U 462 ; WX 571 ; N acaron ; G 496
+U 463 ; WX 376 ; N Icaron ; G 497
+U 464 ; WX 306 ; N icaron ; G 498
+U 465 ; WX 851 ; N Ocaron ; G 499
+U 466 ; WX 640 ; N ocaron ; G 500
+U 467 ; WX 865 ; N Ucaron ; G 501
+U 468 ; WX 636 ; N ucaron ; G 502
+U 469 ; WX 865 ; N Udieresismacron ; G 503
+U 470 ; WX 636 ; N udieresismacron ; G 504
+U 471 ; WX 865 ; N Udieresisacute ; G 505
+U 472 ; WX 636 ; N udieresisacute ; G 506
+U 473 ; WX 865 ; N Udieresiscaron ; G 507
+U 474 ; WX 636 ; N udieresiscaron ; G 508
+U 475 ; WX 865 ; N Udieresisgrave ; G 509
+U 476 ; WX 636 ; N udieresisgrave ; G 510
+U 478 ; WX 833 ; N Adieresismacron ; G 511
+U 479 ; WX 571 ; N adieresismacron ; G 512
+U 480 ; WX 833 ; N Adotmacron ; G 513
+U 481 ; WX 571 ; N adotmacron ; G 514
+U 482 ; WX 1113 ; N AEmacron ; G 515
+U 483 ; WX 834 ; N aemacron ; G 516
+U 486 ; WX 799 ; N Gcaron ; G 517
+U 487 ; WX 563 ; N gcaron ; G 518
+U 488 ; WX 801 ; N Kcaron ; G 519
+U 489 ; WX 647 ; N kcaron ; G 520
+U 490 ; WX 851 ; N Oogonek ; G 521
+U 491 ; WX 640 ; N oogonek ; G 522
+U 492 ; WX 851 ; N Oogonekmacron ; G 523
+U 493 ; WX 640 ; N oogonekmacron ; G 524
+U 497 ; WX 1551 ; N DZ ; G 525
+U 498 ; WX 1374 ; N Dz ; G 526
+U 499 ; WX 1189 ; N dz ; G 527
+U 500 ; WX 799 ; N Gacute ; G 528
+U 501 ; WX 563 ; N gacute ; G 529
+U 504 ; WX 905 ; N Ngrave ; G 530
+U 505 ; WX 636 ; N ngrave ; G 531
+U 506 ; WX 833 ; N Aringacute ; G 532
+U 507 ; WX 571 ; N aringacute ; G 533
+U 508 ; WX 1113 ; N AEacute ; G 534
+U 509 ; WX 834 ; N aeacute ; G 535
+U 510 ; WX 851 ; N Oslashacute ; G 536
+U 511 ; WX 640 ; N oslashacute ; G 537
+U 512 ; WX 833 ; N Adblgrave ; G 538
+U 513 ; WX 571 ; N adblgrave ; G 539
+U 514 ; WX 833 ; N Ainvertedbreve ; G 540
+U 515 ; WX 571 ; N ainvertedbreve ; G 541
+U 516 ; WX 647 ; N Edblgrave ; G 542
+U 517 ; WX 596 ; N edblgrave ; G 543
+U 518 ; WX 647 ; N Einvertedbreve ; G 544
+U 519 ; WX 596 ; N einvertedbreve ; G 545
+U 520 ; WX 376 ; N Idblgrave ; G 546
+U 521 ; WX 306 ; N idblgrave ; G 547
+U 522 ; WX 376 ; N Iinvertedbreve ; G 548
+U 523 ; WX 306 ; N iinvertedbreve ; G 549
+U 524 ; WX 851 ; N Odblgrave ; G 550
+U 525 ; WX 640 ; N odblgrave ; G 551
+U 526 ; WX 851 ; N Oinvertedbreve ; G 552
+U 527 ; WX 640 ; N oinvertedbreve ; G 553
+U 528 ; WX 748 ; N Rdblgrave ; G 554
+U 529 ; WX 493 ; N rdblgrave ; G 555
+U 530 ; WX 748 ; N Rinvertedbreve ; G 556
+U 531 ; WX 493 ; N rinvertedbreve ; G 557
+U 532 ; WX 865 ; N Udblgrave ; G 558
+U 533 ; WX 636 ; N udblgrave ; G 559
+U 534 ; WX 865 ; N Uinvertedbreve ; G 560
+U 535 ; WX 636 ; N uinvertedbreve ; G 561
+U 536 ; WX 612 ; N Scommaaccent ; G 562
+U 537 ; WX 484 ; N scommaaccent ; G 563
+U 538 ; WX 768 ; N Tcommaaccent ; G 564
+U 539 ; WX 469 ; N tcommaaccent ; G 565
+U 542 ; WX 885 ; N Hcaron ; G 566
+U 543 ; WX 636 ; N hcaron ; G 567
+U 550 ; WX 833 ; N Adotaccent ; G 568
+U 551 ; WX 571 ; N adotaccent ; G 569
+U 552 ; WX 647 ; N Ecedilla ; G 570
+U 553 ; WX 596 ; N ecedilla ; G 571
+U 554 ; WX 851 ; N Odieresismacron ; G 572
+U 555 ; WX 640 ; N odieresismacron ; G 573
+U 556 ; WX 851 ; N Otildemacron ; G 574
+U 557 ; WX 640 ; N otildemacron ; G 575
+U 558 ; WX 851 ; N Odotaccent ; G 576
+U 559 ; WX 640 ; N odotaccent ; G 577
+U 560 ; WX 851 ; N Odotaccentmacron ; G 578
+U 561 ; WX 640 ; N odotaccentmacron ; G 579
+U 562 ; WX 751 ; N Ymacron ; G 580
+U 563 ; WX 583 ; N ymacron ; G 581
+U 699 ; WX 302 ; N commaturnedmod ; G 582
+U 700 ; WX 302 ; N afii57929 ; G 583
+U 710 ; WX 333 ; N circumflex ; G 211
+U 711 ; WX 333 ; N caron ; G 219
+U 713 ; WX 333 ; N firsttonechinese ; G 226
+U 728 ; WX 333 ; N breve ; G 213
+U 729 ; WX 333 ; N dotaccent ; G 214
+U 730 ; WX 333 ; N ring ; G 215
+U 731 ; WX 333 ; N ogonek ; G 218
+U 732 ; WX 333 ; N tilde ; G 212
+U 733 ; WX 333 ; N hungarumlaut ; G 217
+U 750 ; WX 562 ; N uni02EE ; G 584
+U 768 ; WX 0 ; N gravecmb ; G 256
+U 769 ; WX 0 ; N acutecmb ; G 257
+U 770 ; WX 0 ; N circumflexcmb ; G 258
+U 771 ; WX 0 ; N tildecmb ; G 259
+U 772 ; WX 0 ; N macroncmb ; G 260
+U 774 ; WX 0 ; N brevecmb ; G 261
+U 775 ; WX 0 ; N dotaccentcmb ; G 262
+U 776 ; WX 0 ; N dieresiscmb ; G 263
+U 777 ; WX 0 ; N hookabovecmb ; G 423
+U 778 ; WX 0 ; N ringcmb ; G 264
+U 779 ; WX 0 ; N hungarumlautcmb ; G 265
+U 780 ; WX 0 ; N caroncmb ; G 266
+U 783 ; WX 0 ; N doublegravecmb ; G 424
+U 785 ; WX 0 ; N invertedbrevecmb ; G 425
+U 795 ; WX 0 ; N horncmb ; G 426
+U 803 ; WX 0 ; N dotbelowcmb ; G 427
+U 804 ; WX 0 ; N dieresisbelowcmb ; G 428
+U 805 ; WX 0 ; N ringbelowcmb ; G 429
+U 806 ; WX 0 ; N commabelowcmb ; G 430
+U 807 ; WX 0 ; N cedillacmb ; G 267
+U 808 ; WX 0 ; N ogonekcmb ; G 268
+U 813 ; WX 0 ; N circumflexbelowcmb ; G 431
+U 814 ; WX 0 ; N brevebelowcmb ; G 432
+U 816 ; WX 0 ; N tildebelowcmb ; G 433
+U 817 ; WX 0 ; N macronbelowcmb ; G 434
+U 824 ; WX 0 ; N soliduslongoverlaycmb ; G 269
+U 832 ; WX 0 ; N gravetonecmb ; G 934
+U 833 ; WX 0 ; N acutetonecmb ; G 935
+U 836 ; WX 0 ; N dialytikatonoscmb ; G 936
+U 847 ; WX 0 ; N combininggraphemejoiner ; G 437
+U 894 ; WX 302 ; N questiongreek ; G 937
+U 901 ; WX 333 ; N dialytikatonos ; G 938
+U 903 ; WX 281 ; N anoteleia ; G 939
+U 1024 ; WX 647 ; N uni0400 ; G 813
+U 1025 ; WX 647 ; N afii10023 ; G 274
+U 1026 ; WX 843 ; N afii10051 ; G 275
+U 1027 ; WX 633 ; N afii10052 ; G 276
+U 1028 ; WX 743 ; N afii10053 ; G 277
+U 1029 ; WX 612 ; N afii10054 ; G 278
+U 1030 ; WX 376 ; N afii10055 ; G 279
+U 1031 ; WX 376 ; N afii10056 ; G 280
+U 1032 ; WX 396 ; N afii10057 ; G 281
+U 1033 ; WX 1060 ; N afii10058 ; G 282
+U 1034 ; WX 1168 ; N afii10059 ; G 283
+U 1035 ; WX 888 ; N afii10060 ; G 284
+U 1036 ; WX 727 ; N afii10061 ; G 285
+U 1037 ; WX 905 ; N uni040D ; G 814
+U 1038 ; WX 723 ; N afii10062 ; G 286
+U 1039 ; WX 885 ; N afii10145 ; G 287
+U 1040 ; WX 833 ; N afii10017 ; G 288
+U 1041 ; WX 709 ; N afii10018 ; G 289
+U 1042 ; WX 749 ; N afii10019 ; G 290
+U 1043 ; WX 633 ; N afii10020 ; G 291
+U 1044 ; WX 865 ; N afii10021 ; G 292
+U 1045 ; WX 647 ; N afii10022 ; G 293
+U 1046 ; WX 1016 ; N afii10024 ; G 294
+U 1047 ; WX 628 ; N afii10025 ; G 295
+U 1048 ; WX 905 ; N afii10026 ; G 296
+U 1049 ; WX 905 ; N afii10027 ; G 297
+U 1050 ; WX 727 ; N afii10028 ; G 298
+U 1051 ; WX 755 ; N afii10029 ; G 299
+U 1052 ; WX 958 ; N afii10030 ; G 300
+U 1053 ; WX 885 ; N afii10031 ; G 301
+U 1054 ; WX 851 ; N afii10032 ; G 302
+U 1055 ; WX 885 ; N afii10033 ; G 303
+U 1056 ; WX 699 ; N afii10034 ; G 304
+U 1057 ; WX 743 ; N afii10035 ; G 305
+U 1058 ; WX 768 ; N afii10036 ; G 306
+U 1059 ; WX 723 ; N afii10037 ; G 307
+U 1060 ; WX 940 ; N afii10038 ; G 308
+U 1061 ; WX 854 ; N afii10039 ; G 309
+U 1062 ; WX 915 ; N afii10040 ; G 310
+U 1063 ; WX 755 ; N afii10041 ; G 311
+U 1064 ; WX 1088 ; N afii10042 ; G 312
+U 1065 ; WX 1118 ; N afii10043 ; G 313
+U 1066 ; WX 802 ; N afii10044 ; G 314
+U 1067 ; WX 1040 ; N afii10045 ; G 315
+U 1068 ; WX 698 ; N afii10046 ; G 316
+U 1069 ; WX 743 ; N afii10047 ; G 317
+U 1070 ; WX 1176 ; N afii10048 ; G 318
+U 1071 ; WX 748 ; N afii10049 ; G 319
+U 1072 ; WX 571 ; N afii10065 ; G 320
+U 1073 ; WX 640 ; N afii10066 ; G 321
+U 1074 ; WX 578 ; N afii10067 ; G 322
+U 1075 ; WX 429 ; N afii10068 ; G 323
+U 1076 ; WX 652 ; N afii10069 ; G 324
+U 1077 ; WX 596 ; N afii10070 ; G 325
+U 1078 ; WX 870 ; N afii10072 ; G 326
+U 1079 ; WX 490 ; N afii10073 ; G 327
+U 1080 ; WX 643 ; N afii10074 ; G 328
+U 1081 ; WX 643 ; N afii10075 ; G 329
+U 1082 ; WX 598 ; N afii10076 ; G 330
+U 1083 ; WX 583 ; N afii10077 ; G 331
+U 1084 ; WX 780 ; N afii10078 ; G 332
+U 1085 ; WX 643 ; N afii10079 ; G 333
+U 1086 ; WX 640 ; N afii10080 ; G 334
+U 1087 ; WX 643 ; N afii10081 ; G 335
+U 1088 ; WX 637 ; N afii10082 ; G 336
+U 1089 ; WX 511 ; N afii10083 ; G 337
+U 1090 ; WX 498 ; N afii10084 ; G 338
+U 1091 ; WX 583 ; N afii10085 ; G 339
+U 1092 ; WX 814 ; N afii10086 ; G 340
+U 1093 ; WX 615 ; N afii10087 ; G 341
+U 1094 ; WX 692 ; N afii10088 ; G 342
+U 1095 ; WX 627 ; N afii10089 ; G 343
+U 1096 ; WX 978 ; N afii10090 ; G 344
+U 1097 ; WX 1027 ; N afii10091 ; G 345
+U 1098 ; WX 645 ; N afii10092 ; G 346
+U 1099 ; WX 837 ; N afii10093 ; G 347
+U 1100 ; WX 560 ; N afii10094 ; G 348
+U 1101 ; WX 511 ; N afii10095 ; G 349
+U 1102 ; WX 935 ; N afii10096 ; G 350
+U 1103 ; WX 574 ; N afii10097 ; G 351
+U 1104 ; WX 596 ; N uni0450 ; G 815
+U 1105 ; WX 596 ; N afii10071 ; G 352
+U 1106 ; WX 636 ; N afii10099 ; G 353
+U 1107 ; WX 429 ; N afii10100 ; G 354
+U 1108 ; WX 511 ; N afii10101 ; G 355
+U 1109 ; WX 484 ; N afii10102 ; G 356
+U 1110 ; WX 306 ; N afii10103 ; G 357
+U 1111 ; WX 306 ; N afii10104 ; G 358
+U 1112 ; WX 306 ; N afii10105 ; G 359
+U 1113 ; WX 830 ; N afii10106 ; G 360
+U 1114 ; WX 905 ; N afii10107 ; G 361
+U 1115 ; WX 636 ; N afii10108 ; G 362
+U 1116 ; WX 598 ; N afii10109 ; G 363
+U 1117 ; WX 643 ; N uni045D ; G 816
+U 1118 ; WX 583 ; N afii10110 ; G 364
+U 1119 ; WX 643 ; N afii10193 ; G 365
+U 1122 ; WX 738 ; N afii10146 ; G 366
+U 1123 ; WX 615 ; N afii10194 ; G 367
+U 1138 ; WX 851 ; N afii10147 ; G 368
+U 1139 ; WX 640 ; N afii10195 ; G 369
+U 1140 ; WX 755 ; N afii10148 ; G 370
+U 1141 ; WX 583 ; N afii10196 ; G 371
+U 1142 ; WX 755 ; N Izhitsadblgravecyrillic ; G 817
+U 1143 ; WX 583 ; N izhitsadblgravecyrillic ; G 818
+U 1168 ; WX 633 ; N afii10050 ; G 372
+U 1169 ; WX 429 ; N afii10098 ; G 373
+U 1170 ; WX 633 ; N uni0492 ; G 374
+U 1171 ; WX 429 ; N uni0493 ; G 375
+U 1174 ; WX 1026 ; N uni0496 ; G 376
+U 1175 ; WX 870 ; N uni0497 ; G 377
+U 1178 ; WX 737 ; N uni049A ; G 378
+U 1179 ; WX 598 ; N uni049B ; G 379
+U 1186 ; WX 915 ; N uni04A2 ; G 380
+U 1187 ; WX 692 ; N uni04A3 ; G 381
+U 1198 ; WX 751 ; N uni04AE ; G 382
+U 1199 ; WX 583 ; N uni04AF ; G 383
+U 1200 ; WX 751 ; N uni04B0 ; G 384
+U 1201 ; WX 583 ; N uni04B1 ; G 385
+U 1202 ; WX 854 ; N uni04B2 ; G 386
+U 1203 ; WX 625 ; N uni04B3 ; G 387
+U 1206 ; WX 785 ; N uni04B6 ; G 388
+U 1207 ; WX 676 ; N uni04B7 ; G 389
+U 1210 ; WX 755 ; N uni04BA ; G 390
+U 1211 ; WX 636 ; N uni04BB ; G 391
+U 1216 ; WX 376 ; N uni04C0 ; G 392
+U 1217 ; WX 1016 ; N Zhebrevecyrillic ; G 819
+U 1218 ; WX 870 ; N zhebrevecyrillic ; G 820
+U 1231 ; WX 306 ; N uni04CF ; G 393
+U 1232 ; WX 833 ; N Abrevecyrillic ; G 821
+U 1233 ; WX 571 ; N abrevecyrillic ; G 822
+U 1234 ; WX 833 ; N Adieresiscyrillic ; G 823
+U 1235 ; WX 571 ; N adieresiscyrillic ; G 824
+U 1236 ; WX 1113 ; N Aiecyrillic ; G 849
+U 1237 ; WX 834 ; N aiecyrillic ; G 850
+U 1238 ; WX 647 ; N Iebrevecyrillic ; G 825
+U 1239 ; WX 596 ; N iebrevecyrillic ; G 826
+U 1240 ; WX 793 ; N uni04D8 ; G 394
+U 1241 ; WX 596 ; N uni04D9 ; G 395
+U 1242 ; WX 793 ; N Schwadieresiscyrillic ; G 827
+U 1243 ; WX 596 ; N schwadieresiscyrillic ; G 828
+U 1244 ; WX 1016 ; N Zhedieresiscyrillic ; G 829
+U 1245 ; WX 870 ; N zhedieresiscyrillic ; G 830
+U 1246 ; WX 628 ; N Zedieresiscyrillic ; G 831
+U 1247 ; WX 490 ; N zedieresiscyrillic ; G 832
+U 1250 ; WX 905 ; N uni04E2 ; G 396
+U 1251 ; WX 643 ; N uni04E3 ; G 397
+U 1252 ; WX 905 ; N Idieresiscyrillic ; G 833
+U 1253 ; WX 643 ; N idieresiscyrillic ; G 834
+U 1254 ; WX 851 ; N Odieresiscyrillic ; G 835
+U 1255 ; WX 640 ; N odieresiscyrillic ; G 836
+U 1256 ; WX 851 ; N uni04E8 ; G 398
+U 1257 ; WX 640 ; N uni04E9 ; G 399
+U 1258 ; WX 851 ; N Obarreddieresiscyrillic ; G 837
+U 1259 ; WX 640 ; N obarreddieresiscyrillic ; G 838
+U 1260 ; WX 743 ; N uni04EC ; G 839
+U 1261 ; WX 511 ; N uni04ED ; G 840
+U 1262 ; WX 723 ; N uni04EE ; G 400
+U 1263 ; WX 583 ; N uni04EF ; G 401
+U 1264 ; WX 723 ; N Udieresiscyrillic ; G 841
+U 1265 ; WX 583 ; N udieresiscyrillic ; G 842
+U 1266 ; WX 723 ; N Uhungarumlautcyrillic ; G 843
+U 1267 ; WX 583 ; N uhungarumlautcyrillic ; G 844
+U 1268 ; WX 755 ; N Chedieresiscyrillic ; G 845
+U 1269 ; WX 627 ; N chedieresiscyrillic ; G 846
+U 1272 ; WX 1040 ; N Yerudieresiscyrillic ; G 847
+U 1273 ; WX 837 ; N yerudieresiscyrillic ; G 848
+U 7680 ; WX 833 ; N Aringbelow ; G 585
+U 7681 ; WX 571 ; N aringbelow ; G 586
+U 7682 ; WX 749 ; N Bdotaccent ; G 587
+U 7683 ; WX 637 ; N bdotaccent ; G 588
+U 7684 ; WX 749 ; N Bdotbelow ; G 589
+U 7685 ; WX 637 ; N bdotbelow ; G 590
+U 7686 ; WX 749 ; N Blinebelow ; G 591
+U 7687 ; WX 637 ; N blinebelow ; G 592
+U 7688 ; WX 743 ; N Ccedillaacute ; G 593
+U 7689 ; WX 511 ; N ccedillaacute ; G 594
+U 7690 ; WX 822 ; N Ddotaccent ; G 595
+U 7691 ; WX 637 ; N ddotaccent ; G 596
+U 7692 ; WX 822 ; N Ddotbelow ; G 597
+U 7693 ; WX 637 ; N ddotbelow ; G 598
+U 7694 ; WX 822 ; N Dlinebelow ; G 599
+U 7695 ; WX 637 ; N dlinebelow ; G 600
+U 7696 ; WX 822 ; N Dcommaaccent ; G 601
+U 7697 ; WX 637 ; N dcommaaccent ; G 602
+U 7698 ; WX 822 ; N Dcircumflexbelow ; G 603
+U 7699 ; WX 637 ; N dcircumflexbelow ; G 604
+U 7700 ; WX 647 ; N Emacrongrave ; G 605
+U 7701 ; WX 596 ; N emacrongrave ; G 606
+U 7702 ; WX 647 ; N Emacronacute ; G 607
+U 7703 ; WX 596 ; N emacronacute ; G 608
+U 7704 ; WX 647 ; N Ecircumflexbelow ; G 609
+U 7705 ; WX 596 ; N ecircumflexbelow ; G 610
+U 7706 ; WX 647 ; N Etildebelow ; G 611
+U 7707 ; WX 596 ; N etildebelow ; G 612
+U 7708 ; WX 647 ; N Ecedillabreve ; G 613
+U 7709 ; WX 596 ; N ecedillabreve ; G 614
+U 7710 ; WX 622 ; N Fdotaccent ; G 615
+U 7711 ; WX 369 ; N fdotaccent ; G 616
+U 7712 ; WX 799 ; N Gmacron ; G 617
+U 7713 ; WX 563 ; N gmacron ; G 618
+U 7714 ; WX 885 ; N Hdotaccent ; G 619
+U 7715 ; WX 636 ; N hdotaccent ; G 620
+U 7716 ; WX 885 ; N Hdotbelow ; G 621
+U 7717 ; WX 636 ; N hdotbelow ; G 622
+U 7718 ; WX 885 ; N Hdieresis ; G 623
+U 7719 ; WX 636 ; N hdieresis ; G 624
+U 7720 ; WX 885 ; N Hcedilla ; G 625
+U 7721 ; WX 636 ; N hcedilla ; G 626
+U 7722 ; WX 885 ; N Hbrevebelow ; G 627
+U 7723 ; WX 636 ; N hbrevebelow ; G 628
+U 7724 ; WX 376 ; N Itildebelow ; G 629
+U 7725 ; WX 306 ; N itildebelow ; G 630
+U 7726 ; WX 376 ; N Idieresisacute ; G 631
+U 7727 ; WX 306 ; N idieresisacute ; G 632
+U 7728 ; WX 801 ; N Kacute ; G 633
+U 7729 ; WX 647 ; N kacute ; G 634
+U 7730 ; WX 801 ; N Kdotbelow ; G 635
+U 7731 ; WX 647 ; N kdotbelow ; G 636
+U 7732 ; WX 801 ; N Klinebelow ; G 637
+U 7733 ; WX 647 ; N klinebelow ; G 638
+U 7734 ; WX 633 ; N Ldotbelow ; G 639
+U 7735 ; WX 306 ; N ldotbelow ; G 640
+U 7736 ; WX 633 ; N Ldotbelowmacron ; G 641
+U 7737 ; WX 306 ; N ldotbelowmacron ; G 642
+U 7738 ; WX 633 ; N Llinebelow ; G 643
+U 7739 ; WX 306 ; N llinebelow ; G 644
+U 7740 ; WX 633 ; N Lcircumflexbelow ; G 645
+U 7741 ; WX 306 ; N lcircumflexbelow ; G 646
+U 7742 ; WX 958 ; N Macute ; G 647
+U 7743 ; WX 990 ; N macute ; G 648
+U 7744 ; WX 958 ; N Mdotaccent ; G 649
+U 7745 ; WX 990 ; N mdotaccent ; G 650
+U 7746 ; WX 958 ; N Mdotbelow ; G 651
+U 7747 ; WX 990 ; N mdotbelow ; G 652
+U 7748 ; WX 905 ; N Ndotaccent ; G 653
+U 7749 ; WX 636 ; N ndotaccent ; G 654
+U 7750 ; WX 905 ; N Ndotbelow ; G 655
+U 7751 ; WX 636 ; N ndotbelow ; G 656
+U 7752 ; WX 905 ; N Nlinebelow ; G 657
+U 7753 ; WX 636 ; N nlinebelow ; G 658
+U 7754 ; WX 905 ; N Ncircumflexbelow ; G 659
+U 7755 ; WX 636 ; N ncircumflexbelow ; G 660
+U 7756 ; WX 851 ; N Otildeacute ; G 661
+U 7757 ; WX 640 ; N otildeacute ; G 662
+U 7758 ; WX 851 ; N Otildedieresis ; G 663
+U 7759 ; WX 640 ; N otildedieresis ; G 664
+U 7760 ; WX 851 ; N Omacrongrave ; G 665
+U 7761 ; WX 640 ; N omacrongrave ; G 666
+U 7762 ; WX 851 ; N Omacronacute ; G 667
+U 7763 ; WX 640 ; N omacronacute ; G 668
+U 7764 ; WX 699 ; N Pacute ; G 669
+U 7765 ; WX 637 ; N pacute ; G 670
+U 7766 ; WX 699 ; N Pdotaccent ; G 671
+U 7767 ; WX 637 ; N pdotaccent ; G 672
+U 7768 ; WX 748 ; N Rdotaccent ; G 673
+U 7769 ; WX 493 ; N rdotaccent ; G 674
+U 7770 ; WX 748 ; N Rdotbelow ; G 675
+U 7771 ; WX 493 ; N rdotbelow ; G 676
+U 7772 ; WX 748 ; N Rdotbelowmacron ; G 677
+U 7773 ; WX 493 ; N rdotbelowmacron ; G 678
+U 7774 ; WX 748 ; N Rlinebelow ; G 679
+U 7775 ; WX 493 ; N rlinebelow ; G 680
+U 7776 ; WX 612 ; N Sdotaccent ; G 681
+U 7777 ; WX 484 ; N sdotaccent ; G 682
+U 7778 ; WX 612 ; N Sdotbelow ; G 683
+U 7779 ; WX 484 ; N sdotbelow ; G 684
+U 7780 ; WX 612 ; N Sacutedotaccent ; G 685
+U 7781 ; WX 484 ; N sacutedotaccent ; G 686
+U 7782 ; WX 612 ; N Scarondotaccent ; G 687
+U 7783 ; WX 484 ; N scarondotaccent ; G 688
+U 7784 ; WX 612 ; N Sdotbelowdotaccent ; G 689
+U 7785 ; WX 484 ; N sdotbelowdotaccent ; G 690
+U 7786 ; WX 768 ; N Tdotaccent ; G 691
+U 7787 ; WX 469 ; N tdotaccent ; G 692
+U 7788 ; WX 768 ; N Tdotbelow ; G 693
+U 7789 ; WX 469 ; N tdotbelow ; G 694
+U 7790 ; WX 768 ; N Tlinebelow ; G 695
+U 7791 ; WX 469 ; N tlinebelow ; G 696
+U 7792 ; WX 768 ; N Tcircumflexbelow ; G 697
+U 7793 ; WX 469 ; N tcircumflexbelow ; G 698
+U 7794 ; WX 865 ; N Udieresisbelow ; G 699
+U 7795 ; WX 636 ; N udieresisbelow ; G 700
+U 7796 ; WX 865 ; N Utildebelow ; G 701
+U 7797 ; WX 636 ; N utildebelow ; G 702
+U 7798 ; WX 865 ; N Ucircumflexbelow ; G 703
+U 7799 ; WX 636 ; N ucircumflexbelow ; G 704
+U 7800 ; WX 865 ; N Utildeacute ; G 705
+U 7801 ; WX 636 ; N utildeacute ; G 706
+U 7802 ; WX 865 ; N Umacrondieresis ; G 707
+U 7803 ; WX 636 ; N umacrondieresis ; G 708
+U 7804 ; WX 755 ; N Vtilde ; G 709
+U 7805 ; WX 583 ; N vtilde ; G 710
+U 7806 ; WX 755 ; N Vdotbelow ; G 711
+U 7807 ; WX 583 ; N vdotbelow ; G 712
+U 7808 ; WX 1190 ; N Wgrave ; G 713
+U 7809 ; WX 854 ; N wgrave ; G 714
+U 7810 ; WX 1190 ; N Wacute ; G 715
+U 7811 ; WX 854 ; N wacute ; G 716
+U 7812 ; WX 1190 ; N Wdieresis ; G 717
+U 7813 ; WX 854 ; N wdieresis ; G 718
+U 7814 ; WX 1190 ; N Wdotaccent ; G 719
+U 7815 ; WX 854 ; N wdotaccent ; G 720
+U 7816 ; WX 1190 ; N Wdotbelow ; G 721
+U 7817 ; WX 854 ; N wdotbelow ; G 722
+U 7818 ; WX 854 ; N Xdotaccent ; G 723
+U 7819 ; WX 615 ; N xdotaccent ; G 724
+U 7820 ; WX 854 ; N Xdieresis ; G 725
+U 7821 ; WX 615 ; N xdieresis ; G 726
+U 7822 ; WX 751 ; N Ydotaccent ; G 727
+U 7823 ; WX 583 ; N ydotaccent ; G 728
+U 7824 ; WX 729 ; N Zcircumflex ; G 729
+U 7825 ; WX 552 ; N zcircumflex ; G 730
+U 7826 ; WX 729 ; N Zdotbelow ; G 731
+U 7827 ; WX 552 ; N zdotbelow ; G 732
+U 7828 ; WX 729 ; N Zlinebelow ; G 733
+U 7829 ; WX 552 ; N zlinebelow ; G 734
+U 7830 ; WX 636 ; N hlinebelow ; G 735
+U 7831 ; WX 469 ; N tdieresis ; G 736
+U 7832 ; WX 854 ; N wring ; G 737
+U 7833 ; WX 583 ; N yring ; G 738
+U 7840 ; WX 833 ; N Adotbelow ; G 739
+U 7841 ; WX 571 ; N adotbelow ; G 740
+U 7842 ; WX 833 ; N Ahookabove ; G 741
+U 7843 ; WX 571 ; N ahookabove ; G 742
+U 7844 ; WX 833 ; N Acircumflexacute ; G 743
+U 7845 ; WX 571 ; N acircumflexacute ; G 744
+U 7846 ; WX 833 ; N Acircumflexgrave ; G 745
+U 7847 ; WX 571 ; N acircumflexgrave ; G 746
+U 7848 ; WX 833 ; N Acircumflexhookabove ; G 747
+U 7849 ; WX 571 ; N acircumflexhookabove ; G 748
+U 7850 ; WX 833 ; N Acircumflextilde ; G 749
+U 7851 ; WX 571 ; N acircumflextilde ; G 750
+U 7852 ; WX 833 ; N Acircumflexdotbelow ; G 751
+U 7853 ; WX 571 ; N acircumflexdotbelow ; G 752
+U 7854 ; WX 833 ; N Abreveacute ; G 753
+U 7855 ; WX 571 ; N abreveacute ; G 754
+U 7856 ; WX 833 ; N Abrevegrave ; G 755
+U 7857 ; WX 571 ; N abrevegrave ; G 756
+U 7858 ; WX 833 ; N Abrevehookabove ; G 757
+U 7859 ; WX 571 ; N abrevehookabove ; G 758
+U 7860 ; WX 833 ; N Abrevetilde ; G 759
+U 7861 ; WX 571 ; N abrevetilde ; G 760
+U 7862 ; WX 833 ; N Abrevedotbelow ; G 761
+U 7863 ; WX 571 ; N abrevedotbelow ; G 762
+U 7864 ; WX 647 ; N Edotbelow ; G 763
+U 7865 ; WX 596 ; N edotbelow ; G 764
+U 7866 ; WX 647 ; N Ehookabove ; G 765
+U 7867 ; WX 596 ; N ehookabove ; G 766
+U 7868 ; WX 647 ; N Etilde ; G 767
+U 7869 ; WX 596 ; N etilde ; G 768
+U 7870 ; WX 647 ; N Ecircumflexacute ; G 769
+U 7871 ; WX 596 ; N ecircumflexacute ; G 770
+U 7872 ; WX 647 ; N Ecircumflexgrave ; G 771
+U 7873 ; WX 596 ; N ecircumflexgrave ; G 772
+U 7874 ; WX 647 ; N Ecircumflexhookabove ; G 773
+U 7875 ; WX 596 ; N ecircumflexhookabove ; G 774
+U 7876 ; WX 647 ; N Ecircumflextilde ; G 775
+U 7877 ; WX 596 ; N ecircumflextilde ; G 776
+U 7878 ; WX 647 ; N Ecircumflexdotbelow ; G 777
+U 7879 ; WX 596 ; N ecircumflexdotbelow ; G 778
+U 7880 ; WX 376 ; N Ihookabove ; G 779
+U 7881 ; WX 306 ; N ihookabove ; G 780
+U 7882 ; WX 376 ; N Idotbelow ; G 781
+U 7883 ; WX 306 ; N idotbelow ; G 782
+U 7884 ; WX 851 ; N Odotbelow ; G 783
+U 7885 ; WX 640 ; N odotbelow ; G 784
+U 7886 ; WX 851 ; N Ohookabove ; G 785
+U 7887 ; WX 640 ; N ohookabove ; G 786
+U 7888 ; WX 851 ; N Ocircumflexacute ; G 787
+U 7889 ; WX 640 ; N ocircumflexacute ; G 788
+U 7890 ; WX 851 ; N Ocircumflexgrave ; G 789
+U 7891 ; WX 640 ; N ocircumflexgrave ; G 790
+U 7892 ; WX 851 ; N Ocircumflexhookabove ; G 791
+U 7893 ; WX 640 ; N ocircumflexhookabove ; G 792
+U 7894 ; WX 851 ; N Ocircumflextilde ; G 793
+U 7895 ; WX 640 ; N ocircumflextilde ; G 794
+U 7896 ; WX 851 ; N Ocircumflexdotbelow ; G 795
+U 7897 ; WX 640 ; N ocircumflexdotbelow ; G 796
+U 7908 ; WX 865 ; N Udotbelow ; G 797
+U 7909 ; WX 636 ; N udotbelow ; G 798
+U 7910 ; WX 865 ; N Uhookabove ; G 799
+U 7911 ; WX 636 ; N uhookabove ; G 800
+U 7922 ; WX 751 ; N Ygrave ; G 801
+U 7923 ; WX 583 ; N ygrave ; G 802
+U 7924 ; WX 751 ; N Ydotbelow ; G 803
+U 7925 ; WX 583 ; N ydotbelow ; G 804
+U 7926 ; WX 751 ; N Yhookabove ; G 805
+U 7927 ; WX 583 ; N yhookabove ; G 806
+U 7928 ; WX 751 ; N Ytilde ; G 807
+U 7929 ; WX 583 ; N ytilde ; G 808
+U 8203 ; WX 0 ; N zerowidthspace ; G 438
+U 8204 ; WX 0 ; N afii61664 ; G 439
+U 8205 ; WX 0 ; N afii301 ; G 440
+U 8211 ; WX 500 ; N endash ; G 175
+U 8212 ; WX 1000 ; N emdash ; G 176
+U 8216 ; WX 302 ; N quoteleft ; G 179
+U 8217 ; WX 302 ; N quoteright ; G 180
+U 8218 ; WX 302 ; N quotesinglbase ; G 192
+U 8220 ; WX 562 ; N quotedblleft ; G 177
+U 8221 ; WX 562 ; N quotedblright ; G 178
+U 8222 ; WX 562 ; N quotedblbase ; G 193
+U 8224 ; WX 552 ; N dagger ; G 131
+U 8225 ; WX 552 ; N daggerdbl ; G 191
+U 8226 ; WX 500 ; N bullet ; G 136
+U 8230 ; WX 1000 ; N ellipsis ; G 169
+U 8240 ; WX 1175 ; N perthousand ; G 194
+U 8249 ; WX 354 ; N guilsinglleft ; G 187
+U 8250 ; WX 354 ; N guilsinglright ; G 188
+U 8260 ; WX 103 ; N fraction ; G 185
+U 8364 ; WX 622 ; N Euro ; G 186
+U 8372 ; WX 594 ; N uni20B4 ; G 416
+U 8451 ; WX 1142 ; N centigrade ; G 441
+U 8457 ; WX 1021 ; N fahrenheit ; G 442
+U 8470 ; WX 1312 ; N afii61352 ; G 417
+U 8482 ; WX 948 ; N trademark ; G 141
+U 8490 ; WX 801 ; N kelvin ; G 443
+U 8491 ; WX 833 ; N angstrom ; G 444
+U 8544 ; WX 376 ; N Oneroman ; G 445
+U 8545 ; WX 752 ; N Tworoman ; G 446
+U 8546 ; WX 1128 ; N Threeroman ; G 447
+U 8547 ; WX 1131 ; N Fourroman ; G 448
+U 8548 ; WX 755 ; N Fiveroman ; G 449
+U 8549 ; WX 1131 ; N Sixroman ; G 450
+U 8550 ; WX 1507 ; N Sevenroman ; G 451
+U 8551 ; WX 1883 ; N Eightroman ; G 452
+U 8552 ; WX 1230 ; N Nineroman ; G 453
+U 8553 ; WX 854 ; N Tenroman ; G 454
+U 8554 ; WX 1230 ; N Elevenroman ; G 455
+U 8555 ; WX 1606 ; N Twelveroman ; G 456
+U 8556 ; WX 633 ; N uni216C ; G 457
+U 8557 ; WX 743 ; N uni216D ; G 458
+U 8558 ; WX 822 ; N uni216E ; G 459
+U 8559 ; WX 958 ; N uni216F ; G 460
+U 8560 ; WX 306 ; N oneroman ; G 461
+U 8561 ; WX 612 ; N tworoman ; G 462
+U 8562 ; WX 918 ; N threeroman ; G 463
+U 8563 ; WX 889 ; N fourroman ; G 464
+U 8564 ; WX 583 ; N fiveroman ; G 465
+U 8565 ; WX 889 ; N sixroman ; G 466
+U 8566 ; WX 1195 ; N sevenroman ; G 467
+U 8567 ; WX 1501 ; N eightroman ; G 468
+U 8568 ; WX 921 ; N nineroman ; G 469
+U 8569 ; WX 615 ; N tenroman ; G 470
+U 8570 ; WX 921 ; N elevenroman ; G 471
+U 8571 ; WX 1228 ; N twelveroman ; G 472
+U 8572 ; WX 306 ; N uni217C ; G 473
+U 8573 ; WX 511 ; N uni217D ; G 474
+U 8574 ; WX 637 ; N uni217E ; G 475
+U 8575 ; WX 990 ; N thousandroman ; G 476
+U 8722 ; WX 667 ; N minus ; G 271
+U 63743 ; WX 790 ; N applelogo ; G 255
+U 64257 ; WX 651 ; N fi ; G 189
+U 64258 ; WX 651 ; N fl ; G 190
+U 65040 ; WX 302 ; N uniFE10 ; G 953
+U 65043 ; WX 281 ; N uniFE13 ; G 954
+U 65044 ; WX 302 ; N uniFE14 ; G 955
+U 65045 ; WX 302 ; N uniFE15 ; G 956
+U 65046 ; WX 385 ; N uniFE16 ; G 957
+U 65049 ; WX 1000 ; N uniFE19 ; G 958
+U 65073 ; WX 1000 ; N emdashvertical ; G 959
+U 65074 ; WX 500 ; N endashvertical ; G 960
+U 65075 ; WX 500 ; N underscorevertical ; G 961
+U 65076 ; WX 500 ; N wavyunderscorevertical ; G 962
+U 65077 ; WX 385 ; N parenleftvertical ; G 963
+U 65078 ; WX 385 ; N parenrightvertical ; G 964
+U 65079 ; WX 385 ; N braceleftvertical ; G 965
+U 65080 ; WX 385 ; N bracerightvertical ; G 966
+U 65095 ; WX 448 ; N uniFE47 ; G 967
+U 65096 ; WX 448 ; N uniFE48 ; G 968
+EndCharMetrics
+StartKernData 
+StartKernPairs 1725
+
+KPX percent quotesingle -29
+KPX percent plus -29
+KPX percent five -29
+KPX percent eight -205
+KPX percent nine -59
+KPX percent colon -147
+KPX percent semicolon -117
+KPX percent equal -205
+KPX percent T 29
+KPX percent Y 29
+KPX percent Z -59
+KPX percent bracketleft -29
+KPX percent bracketright -29
+KPX percent ampersand 39
+
+KPX ampersand percent -59
+KPX ampersand nine -29
+KPX ampersand c -59
+KPX ampersand d -59
+KPX ampersand i -29
+
+KPX quotesingle quotesingle -29
+KPX quotesingle three -29
+
+KPX parenleft percent -88
+KPX parenleft colon -31
+KPX parenleft equal -88
+KPX parenleft c -88
+KPX parenleft d -88
+KPX parenleft parenright 42
+
+KPX asterisk percent -117
+KPX asterisk E 29
+KPX asterisk I -29
+KPX asterisk S -29
+KPX asterisk c -117
+KPX asterisk d -117
+KPX asterisk m 29
+KPX asterisk o 29
+KPX asterisk braceright -29
+
+KPX plus percent -29
+KPX plus comma 45
+
+KPX period percent -29
+KPX period E 29
+KPX period Y 57
+KPX period c -29
+KPX period d -29
+KPX period m 29
+KPX period o 29
+KPX period slash 48
+
+KPX slash CR 117
+KPX slash quotesingle -88
+KPX slash plus -88
+KPX slash three -88
+KPX slash I -88
+KPX slash S -88
+KPX slash Y -59
+KPX slash Z -117
+KPX slash bracketleft -88
+KPX slash bracketright -117
+KPX slash h -88
+KPX slash braceright -88
+
+KPX zero percent -29
+KPX zero quotesingle -117
+KPX zero plus -117
+KPX zero three -117
+KPX zero seven -117
+KPX zero eight -264
+KPX zero nine -117
+KPX zero colon -205
+KPX zero semicolon -205
+KPX zero equal -264
+KPX zero bracketleft -147
+KPX zero bracketright -147
+KPX zero h -117
+KPX zero i -117
+KPX zero twosuperior -88
+KPX zero acute -117
+
+KPX two percent -29
+KPX two c -29
+KPX two d -29
+
+KPX three percent -88
+KPX three two -29
+KPX three eight -117
+KPX three colon -31
+KPX three semicolon -29
+KPX three less -88
+KPX three equal -88
+KPX three c -88
+KPX three d -88
+
+KPX four percent -176
+KPX four E -59
+KPX four I -59
+KPX four S -59
+KPX four c -176
+KPX four d -176
+KPX four o -59
+KPX four five 54
+
+KPX five CR 29
+KPX five percent -59
+KPX five eight -88
+KPX five colon -29
+KPX five semicolon -29
+KPX five equal -88
+KPX five J 57
+KPX five K 29
+KPX five N 57
+KPX five T 59
+
+KPX six eight -88
+KPX six nine -29
+KPX six colon -29
+KPX six semicolon -29
+KPX six equal -59
+KPX six E 59
+KPX six I -29
+KPX six Y 29
+KPX six Z -29
+KPX six i -29
+KPX six m 59
+KPX six o 59
+
+KPX seven eight 57
+
+KPX eight percent -176
+KPX eight quotesingle -117
+KPX eight plus -117
+KPX eight three -117
+KPX eight five -117
+KPX eight eight -29
+KPX eight E -117
+KPX eight G -205
+KPX eight I -236
+KPX eight M -29
+KPX eight P -29
+KPX eight Q -59
+KPX eight S -205
+KPX eight V -59
+KPX eight W -176
+KPX eight Y -59
+KPX eight bracketleft -29
+KPX eight bracketright -59
+KPX eight asciicircum -29
+KPX eight c -176
+KPX eight d -176
+KPX eight h -117
+KPX eight o -117
+
+KPX nine percent -88
+KPX nine c -88
+KPX nine d -88
+
+KPX colon percent -147
+KPX colon quotesingle -59
+KPX colon plus -59
+KPX colon three -59
+KPX colon five -59
+KPX colon E -59
+KPX colon I -117
+KPX colon M -29
+KPX colon S -117
+KPX colon V -29
+KPX colon Y -59
+KPX colon bracketright -59
+KPX colon c -147
+KPX colon d -147
+KPX colon h -59
+KPX colon o -59
+KPX colon semicolon 60
+
+KPX semicolon percent -117
+KPX semicolon E -59
+KPX semicolon H -88
+KPX semicolon I -88
+KPX semicolon M -29
+KPX semicolon S -88
+KPX semicolon V -29
+KPX semicolon Y -29
+KPX semicolon bracketright -29
+KPX semicolon c -117
+KPX semicolon d -117
+KPX semicolon o -59
+
+KPX less quotesingle -88
+KPX less plus -88
+KPX less three -88
+KPX less h -88
+
+KPX equal percent -205
+KPX equal quotesingle -88
+KPX equal plus -88
+KPX equal three -88
+KPX equal seven -59
+KPX equal E -117
+KPX equal H -176
+KPX equal I -205
+KPX equal M -59
+KPX equal S -205
+KPX equal T -117
+KPX equal U -205
+KPX equal Y -117
+KPX equal Z -117
+KPX equal c -205
+KPX equal d -205
+KPX equal h -88
+KPX equal o -117
+KPX equal greater 63
+
+KPX E F 29
+KPX E J 29
+KPX E K 29
+KPX E L 29
+KPX E M 29
+KPX E O 29
+KPX E Q 29
+KPX E R 29
+KPX E T 29
+KPX E V 29
+KPX E Y 29
+KPX E bracketleft 29
+
+KPX F P -29
+KPX F Z -29
+KPX F bracketright -29
+KPX F G 72
+
+
+KPX H acute 59
+
+KPX I F 29
+KPX I T 29
+KPX I bracketleft 29
+KPX I acute 29
+KPX I J 75
+
+KPX J CR 205
+KPX J numbersign 117
+KPX J E 57
+KPX J J 59
+KPX J P -29
+KPX J Y 57
+KPX J m 57
+KPX J o 57
+KPX J x 145
+KPX J twosuperior 174
+KPX J acute 174
+
+KPX K E 29
+KPX K P 29
+KPX K T 29
+KPX K V 88
+KPX K bracketright 29
+KPX K m 29
+KPX K o 29
+
+KPX O G -88
+KPX O H -88
+KPX O I -88
+KPX O K -59
+KPX O S -88
+KPX O U -88
+KPX O W -59
+KPX O Y -29
+KPX O bracketright -29
+KPX O braceright -88
+KPX O P 81
+
+KPX P S -29
+
+KPX R bracketleft 29
+KPX R acute 29
+KPX R S 84
+
+KPX S Z -29
+KPX S bracketleft -29
+KPX S backslash -59
+KPX S bracketright -29
+KPX S asciicircum -29
+
+KPX T bracketleft -29
+KPX T bracketright -59
+KPX T asciicircum -59
+
+KPX V E -29
+KPX V G -88
+KPX V H -88
+KPX V I -88
+KPX V K -59
+KPX V M -88
+KPX V N -29
+KPX V O -29
+KPX V P -29
+KPX V S -88
+KPX V T -29
+KPX V U -88
+KPX V W -59
+KPX V X -29
+KPX V Y -29
+KPX V m -29
+KPX V o -29
+KPX V braceright -88
+
+
+KPX X acute 59
+KPX X Y 90
+
+KPX Z G -29
+KPX Z H -29
+KPX Z I -29
+KPX Z S -29
+KPX Z U -29
+KPX Z braceright -29
+
+KPX bracketleft E -29
+KPX bracketleft G -29
+KPX bracketleft H -29
+KPX bracketleft I -29
+KPX bracketleft S -29
+KPX bracketleft U -29
+KPX bracketleft m -29
+KPX bracketleft o -29
+KPX bracketleft braceright -29
+KPX bracketleft backslash 93
+
+KPX backslash G -59
+KPX backslash H -59
+KPX backslash I -88
+KPX backslash S -59
+KPX backslash braceright -59
+
+KPX bracketright I -29
+KPX bracketright acute 57
+
+KPX asciicircum G -29
+KPX asciicircum H -29
+KPX asciicircum I -59
+KPX asciicircum S -29
+KPX asciicircum braceright -29
+KPX asciicircum underscore 96
+
+KPX c quotesingle -29
+KPX c plus -29
+KPX c five -29
+KPX c eight -205
+KPX c nine -59
+KPX c colon -147
+KPX c semicolon -117
+KPX c equal -205
+KPX c Y 29
+KPX c Z -59
+KPX c bracketleft -29
+KPX c bracketright -29
+
+KPX d quotesingle -29
+KPX d plus -29
+KPX d five -29
+KPX d eight -205
+KPX d nine -59
+KPX d colon -147
+KPX d semicolon -117
+KPX d equal -205
+KPX d Z -59
+KPX d bracketleft -29
+KPX d bracketright -29
+KPX d e 102
+
+KPX h percent -88
+KPX h eight -117
+KPX h colon -31
+KPX h semicolon -29
+KPX h less -88
+KPX h equal -88
+
+KPX i percent -88
+
+KPX m bracketleft 29
+KPX m n 111
+
+KPX o bracketleft 29
+
+KPX braceright Z -29
+KPX braceright bracketleft -29
+KPX braceright backslash -59
+KPX braceright bracketright -29
+KPX braceright asciicircum -29
+
+KPX plusminus percent -29
+KPX plusminus c -29
+KPX plusminus d -29
+
+KPX threesuperior percent -29
+KPX threesuperior c -29
+KPX threesuperior d -29
+KPX threesuperior acute 181
+
+KPX acute H -59
+KPX acute W -29
+KPX acute Z 29
+
+KPX Agrave Agrave -59
+
+KPX NULL U 0
+KPX NULL NULL 0
+KPX NULL bracketright 0
+
+KPX Abreve CR 404
+KPX Abreve macroncmb 258
+
+
+
+
+KPX quotedbl numbersign 36
+
+KPX one two 51
+
+KPX at A 66
+
+KPX C D 69
+
+KPX L M 78
+
+KPX U V 87
+
+KPX a b 99
+
+KPX g h 105
+
+KPX j k 108
+
+KPX p q 114
+
+KPX s t 117
+
+KPX v w 120
+
+KPX y z 123
+
+KPX bar braceright 126
+
+KPX cent sterling 164
+
+KPX yen brokenbar 167
+
+KPX copyright ordfeminine 171
+
+KPX softhyphen registered 175
+
+KPX degree plusminus 178
+
+KPX paragraph periodcentered 184
+
+KPX onesuperior ordmasculine 187
+
+KPX onequarter Aogonek 190
+
+KPX questiondown Agrave 193
+
+KPX Acircumflex Adieresis 197
+
+KPX AE Ccedilla 200
+
+KPX Eacute Ecircumflex 203
+
+KPX Igrave Iacute 206
+
+KPX Idieresis Eth 209
+
+KPX Oacute Ocircumflex 213
+
+KPX Odieresis multiply 216
+
+KPX Ugrave Ucircumflex 220
+
+KPX Yacute Thorn 223
+
+KPX agrave aacute 151
+KPX agrave NULL 2300
+
+KPX aogonek Cacute 263
+
+KPX adieresis aring 230
+
+KPX ccedilla egrave 264
+
+KPX Uacute eacute 234
+
+KPX edieresis igrave 237
+
+KPX icircumflex eth 241
+
+KPX ograve oacute 244
+
+KPX otilde odieresis 265
+
+KPX Atilde onehalf 266
+
+KPX cdotaccent Ccaron 269
+
+KPX Dcaron Ograve 271
+
+
+KPX emacron Ebreve 277
+
+KPX Edotaccent edotaccent 280
+
+KPX eogonek Ecaron 283
+
+KPX Gcircumflex gcircumflex 239
+
+KPX acircumflex atilde 286
+
+KPX gbreve Gdotaccent 289
+
+
+
+KPX Itilde itilde 298
+
+KPX imacron Ibreve 301
+
+KPX Iogonek iogonek 304
+
+KPX dotlessi IJ 307
+
+
+
+KPX lacute Lcommaaccent 316
+
+KPX Lcaron lcaron 319
+
+KPX Nacute nacute 325
+
+KPX ncedilla Ncaron 328
+
+
+KPX Omacron omacron 334
+
+KPX obreve Ohungarumlaut 337
+
+KPX OE oe 340
+
+KPX racute Rcommaaccent 343
+
+KPX Rcaron rcaron 346
+
+KPX sacute Scircumflex 349
+
+KPX Scedilla scedilla 352
+
+KPX scaron Tcedilla 355
+
+KPX Tcaron tcaron 358
+
+KPX Umacron umacron 364
+
+KPX ubreve Uring 367
+
+KPX Uhungarumlaut uhungarumlaut 370
+
+KPX uogonek Wcircumflex 373
+
+KPX Ycircumflex ycircumflex 376
+
+KPX Zacute zacute 379
+
+KPX zdotaccent Zcaron 382
+
+KPX yacute thorn 416
+
+KPX Dzcaron dzcaron 455
+
+KPX Lj lj 458
+
+KPX Nj nj 461
+
+KPX acaron Icaron 464
+
+KPX Ocaron ocaron 467
+
+KPX ucaron Udieresismacron 470
+
+KPX Udieresisacute udieresisacute 473
+
+KPX udieresiscaron Udieresisgrave 476
+
+KPX Adotmacron adotmacron 482
+
+
+KPX Gcaron gcaron 488
+
+KPX kcaron uacute 490
+
+KPX oogonek Oogonekmacron 493
+
+KPX DZ Dz 499
+
+KPX Gacute gacute 502
+
+KPX Aringacute aringacute 508
+
+KPX aeacute Oslashacute 511
+
+KPX Adblgrave adblgrave 514
+
+KPX ainvertedbreve Edblgrave 517
+
+KPX Einvertedbreve einvertedbreve 520
+
+KPX idblgrave Iinvertedbreve 523
+
+KPX Odblgrave odblgrave 526
+
+KPX oinvertedbreve Rdblgrave 529
+
+KPX Rinvertedbreve rinvertedbreve 532
+
+KPX udblgrave Uinvertedbreve 535
+
+KPX Scommaaccent scommaaccent 538
+
+
+KPX Hcaron hcaron 544
+
+KPX adotaccent Ecedilla 553
+
+KPX Odieresismacron odieresismacron 556
+
+KPX otildemacron Odotaccent 559
+
+KPX Odotaccentmacron odotaccentmacron 562
+
+
+KPX circumflex caron 712
+
+
+KPX breve dotaccent 730
+
+KPX ogonek tilde 733
+
+KPX circumflexcmb tildecmb 772
+
+KPX dieresiscmb hookabovecmb 778
+
+KPX hungarumlautcmb caroncmb 781
+
+
+KPX dotbelowcmb dieresisbelowcmb 805
+
+KPX commabelowcmb cedillacmb 808
+
+
+
+
+
+
+
+
+
+KPX macroncmb Abreve 772
+
+
+KPX uni0400 uni0400 1024
+
+
+KPX Zhebrevecyrillic aiecyrillic 2048
+
+KPX aiecyrillic aiecyrillic 2732
+
+KPX idieresiscyrillic idieresiscyrillic 1253
+EndKernPairs
+EndKernData
+EndFontMetrics

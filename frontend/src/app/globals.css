@@ -1,0 +1,80 @@
+@import "tailwindcss";
+/* Component classes sit in Tailwind's components layer, so utility classes can override them. */
+@import "./components.css" layer(components);
+
+/*
+ * Design system modelled on giffgaff.com's 2026 site: colours, sizes, spacing
+ * and motion follow theirs. The 4onai name, copy, artwork and fonts are our own
+ * (Mona Sans stands in for their headline typeface, which is proprietary).
+ */
+
+:root {
+  --green: #34ef5a;
+  --ink: #181818;
+  --ink-raised: #252522;
+  --ink-line: #41413e;
+  --paper: #fcfcf8;
+  --bar: #f9f9f5;
+  --canvas: #efefeb;
+  --line: #e5e5e1;
+  --muted: #696966;
+  --dim: #bbbbb7;
+}
+
+@theme inline {
+  --color-green: var(--green);
+  --color-ink: var(--ink);
+  --color-ink-raised: var(--ink-raised);
+  --color-ink-line: var(--ink-line);
+  --color-paper: var(--paper);
+  --color-bar: var(--bar);
+  --color-canvas: var(--canvas);
+  --color-line: var(--line);
+  --color-muted: var(--muted);
+  --color-dim: var(--dim);
+  --font-sans: var(--font-inter-tight), Arial, sans-serif;
+  --font-display: var(--font-mona), "Arial Narrow", Arial, sans-serif;
+  --breakpoint-wide: 90rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Keeps anchor targets clear of the sticky header. */
+    scroll-padding-top: 86px;
+  }
+
+  body {
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 17px;
+  }
+
+  ::selection {
+    background: var(--green);
+    color: var(--ink);
+  }
+
+  /* Dark ring against the element, green ring outside it: visible on light, dark and green. */
+  :focus-visible {
+    outline: 3px solid var(--green);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px var(--ink);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,31 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::create('plans', function (Blueprint $table) {
+            $table->id();
+            $table->string('name');
+            $table->string('slug')->unique();
+            $table->decimal('price_usd', 10, 2);
+            $table->unsignedInteger('data_gb');
+            $table->unsignedInteger('validity_days')->default(30);
+            $table->unsignedInteger('minutes')->nullable();
+            $table->unsignedInteger('sms')->nullable();
+            $table->text('description')->nullable();
+            $table->boolean('popular')->default(false);
+            $table->boolean('active')->default(true);
+            $table->timestamps();
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::dropIfExists('plans');
+    }
+};

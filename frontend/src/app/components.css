@@ -1,0 +1,1087 @@
+/*
+ * Component classes for the site. globals.css imports this file into Tailwind's
+ * components layer; colours and fonts are defined there.
+ */
+
+/* ---------- Type ---------- */
+
+.t-display-xl,
+.t-display-lg,
+.t-display-md,
+.t-heading-xl,
+.t-heading-lg,
+.t-heading-md,
+.t-heading-sm {
+  font-family: var(--font-display);
+  font-stretch: 75%;
+  font-weight: 900;
+  letter-spacing: 0;
+}
+
+.t-display-xl,
+.t-display-lg {
+  font-size: 45px;
+  line-height: 39px;
+}
+
+.t-display-md {
+  font-size: 34px;
+  line-height: 34px;
+}
+
+.t-heading-xl {
+  font-size: 28px;
+  line-height: 28px;
+}
+
+.t-heading-lg,
+.t-heading-md {
+  font-size: 17px;
+  line-height: 17px;
+}
+
+.t-heading-sm {
+  font-size: 13px;
+  line-height: 13px;
+}
+
+.t-body-md {
+  font-size: 13px;
+  line-height: 17px;
+}
+
+.t-body-sm {
+  font-size: 11px;
+  line-height: 17px;
+}
+
+.t-body-xs {
+  font-size: 10px;
+  line-height: 14px;
+}
+
+.t-body-xxs {
+  font-size: 8px;
+  line-height: 11px;
+}
+
+@media (min-width: 768px) {
+  .t-display-xl,
+  .t-display-lg {
+    font-size: 67px;
+    line-height: 59px;
+  }
+
+  .t-display-md {
+    font-size: 45px;
+    line-height: 45px;
+  }
+
+  .t-heading-xl {
+    font-size: 34px;
+    line-height: 34px;
+  }
+
+  .t-heading-lg {
+    font-size: 22px;
+    line-height: 22px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .t-display-xl {
+    font-size: 78px;
+    line-height: 70px;
+  }
+}
+
+/* Navigation and footer links: the display family at regular weight and width. */
+.font-nav {
+  font-family: var(--font-display);
+  font-stretch: 100%;
+  font-weight: 400;
+}
+
+.wordmark {
+  font-family: var(--font-display);
+  font-stretch: 112%;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+/* ---------- Layout ---------- */
+
+.section {
+  width: 100%;
+  padding: 24px 16px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1376px;
+  margin-inline: auto;
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: 32px 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding: 48px 32px;
+  }
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 0 24px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 17px;
+  text-align: center;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.btn-sm {
+  min-height: 40px;
+  font-size: 11px;
+}
+
+.btn-inverted {
+  background: #fff;
+  color: var(--ink);
+}
+
+.btn-outline {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--ink);
+  color: var(--ink);
+}
+
+.btn-outline:focus-visible {
+  box-shadow:
+    inset 0 0 0 1px var(--ink),
+    0 0 0 3px var(--ink);
+}
+
+@media (hover: hover) {
+  .btn:hover {
+    background: var(--line);
+    color: var(--ink);
+  }
+
+  .btn-inverted:hover {
+    background: var(--ink-line);
+    color: #fff;
+  }
+}
+
+/* Green call-to-action shaped like a signpost arrow. */
+.btn-arrow {
+  display: inline-flex;
+  align-items: center;
+  min-height: 56px;
+  padding: 0 44px 0 16px;
+  background: var(--green);
+  clip-path: polygon(0 0, calc(100% - 28px) 0, 100% 50%, calc(100% - 28px) 100%, 0 100%);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-stretch: 75%;
+  font-weight: 900;
+  line-height: 17px;
+  transition: background-color 0.15s ease;
+}
+
+.btn-arrow:focus-visible {
+  background: #fff;
+  box-shadow: none;
+  outline: none;
+}
+
+@media (hover: hover) {
+  .btn-arrow:hover {
+    background: #fff;
+  }
+}
+
+.badge-arrow {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 13px 0 4px;
+  background: var(--green);
+  clip-path: polygon(0 0, calc(100% - 9px) 0, 100% 50%, calc(100% - 9px) 100%, 0 100%);
+  color: var(--ink);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 14px;
+  white-space: nowrap;
+}
+
+/* ---------- Content switcher ---------- */
+
+.switcher {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 4px;
+  border: 1px solid var(--ink);
+}
+
+.switcher-item {
+  display: flex;
+  flex: 1 1 0;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 0 16px;
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 17px;
+  text-align: center;
+}
+
+.switcher-item[aria-selected="true"],
+.switcher-item[aria-current="page"] {
+  background: var(--ink);
+  color: #fff;
+}
+
+/* ---------- Product and plan cards ---------- */
+
+.card {
+  background: var(--paper);
+  box-shadow: inset 0 0 0 1px var(--line);
+  transition:
+    background-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+a.card:focus-visible {
+  box-shadow:
+    inset 0 0 0 1px var(--ink),
+    0 0 0 3px var(--ink);
+}
+
+@media (hover: hover) {
+  a.card:hover {
+    background: var(--line);
+    box-shadow: inset 0 0 0 1px var(--ink);
+  }
+}
+
+/* ---------- Masthead ---------- */
+
+@keyframes mh-sweep {
+  from {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes mh-rise {
+  from {
+    opacity: 0.1;
+    transform: translateY(24px);
+  }
+}
+
+@keyframes mh-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes mh-drop-down {
+  from {
+    opacity: 0;
+    transform: translateY(-24px);
+  }
+}
+
+@keyframes mh-drop-in {
+  from {
+    opacity: 0.1;
+    transform: translateY(35%);
+  }
+}
+
+.masthead {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.masthead-intro {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-height: 320px;
+  padding: 40px 16px 32px;
+  background: var(--green);
+}
+
+.masthead-arrow-shape {
+  display: none;
+}
+
+.masthead-title {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  animation: mh-rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) 0.35s both;
+}
+
+/* On small screens the title, strapline and button are siblings spaced by the intro's gap. */
+.masthead-cta {
+  display: contents;
+}
+
+.masthead-sub {
+  padding-right: 64px;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 17px;
+  animation: mh-fade 0.5s ease 0.84s both;
+}
+
+.masthead-shop {
+  width: 217px;
+  max-width: calc(100% - 64px);
+  animation: mh-fade 0.5s ease 0.84s both;
+}
+
+.masthead-down {
+  position: absolute;
+  right: 16px;
+  bottom: 32px;
+  width: 56px;
+  height: 99px;
+  background: var(--ink);
+  clip-path: polygon(0 0, 100% 0, 100% 71.7%, 50% 100%, 0 71.7%);
+  animation: mh-drop-down 0.5s cubic-bezier(0.34, 1.4, 0.64, 1) 0.525s both;
+}
+
+.masthead-offers {
+  display: flex;
+  flex-direction: column;
+  background: var(--ink);
+}
+
+.masthead-cards {
+  display: flex;
+  flex-direction: column;
+  min-height: 350px;
+}
+
+.offer-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex: 1 1 0;
+  border-top: 1px solid var(--ink-line);
+  color: #fff;
+  transition: flex-grow 0.3s ease-in-out;
+}
+
+.offer-card:focus-visible {
+  box-shadow: inset 0 0 0 3px var(--green);
+  outline: none;
+}
+
+.offer-fill {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--ink-raised);
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.offer-text {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding: 16px;
+  transition: padding-bottom 0.3s ease-in-out;
+}
+
+.offer-title {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-stretch: 75%;
+  font-weight: 900;
+  line-height: 17px;
+}
+
+.offer-sub {
+  margin-top: 8px;
+  color: var(--dim);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 17px;
+  transition:
+    color 0.3s ease-in-out,
+    margin-top 0.3s ease-in-out;
+}
+
+.offer-cta {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  z-index: 1;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.offer-media {
+  position: relative;
+  flex: none;
+  width: 120px;
+  overflow: hidden;
+}
+
+/* Artwork is anchored to the top of its slot and runs off the bottom edge. */
+.offer-art {
+  position: absolute;
+  top: var(--art-top);
+  left: 50%;
+  width: var(--art-w);
+  height: var(--art-h);
+  margin-left: calc(var(--art-w) / -2);
+  animation: mh-drop-in 0.8s cubic-bezier(0.34, 1.4, 0.64, 1) var(--art-delay, 0.525s) both;
+}
+
+.offer-art-crop {
+  --art-top: 16px;
+  --art-w: 84px;
+  --art-h: 172px;
+}
+
+.offer-art-whole {
+  --art-top: 14px;
+  --art-w: 62px;
+  --art-h: 128px;
+}
+
+.offer-art-accessory {
+  --art-top: 18px;
+  --art-w: 56px;
+  --art-h: 140px;
+  color: #fff;
+}
+
+.masthead-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 16px;
+  border-top: 1px solid var(--ink-line);
+}
+
+.masthead-actions .btn {
+  flex: 1 1 100%;
+  min-height: 40px;
+  font-size: 11px;
+}
+
+@media (min-width: 768px) {
+  .masthead-intro {
+    padding-inline: 24px;
+  }
+
+  .masthead-down {
+    right: 24px;
+  }
+
+  .offer-text {
+    padding-inline: 24px;
+  }
+
+  .offer-title {
+    font-size: 22px;
+    line-height: 22px;
+  }
+
+  .offer-cta {
+    left: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .masthead {
+    flex-direction: row;
+    height: 720px;
+  }
+
+  /*
+   * The intro is a size container, so the arrow and headline scale with the
+   * panel (cqw) instead of the window. --edge keeps content on the 1376px grid
+   * once the window is wider than 1440px.
+   */
+  .masthead-intro {
+    --edge: calc(32px + max(0px, (100vw - 1440px) / 2));
+    flex: 1 1 0;
+    justify-content: space-between;
+    min-width: 0;
+    padding: 16px 32px 16px var(--edge);
+    overflow: hidden;
+    container-type: inline-size;
+  }
+
+  .masthead-arrow {
+    --arrow-w: min(639px, calc(100cqw * 639 / 688));
+    position: relative;
+    width: var(--arrow-w);
+    aspect-ratio: 639 / 285;
+  }
+
+  .masthead-arrow-shape {
+    position: absolute;
+    top: 0;
+    left: calc(var(--edge) * -1);
+    display: block;
+    width: calc(var(--arrow-w) * 651.4 / 639 + var(--edge));
+    height: 101.754%;
+    background: var(--ink);
+    clip-path: polygon(
+      0 0,
+      calc(100% - var(--arrow-w) * 0.222) 0,
+      100% 50%,
+      calc(100% - var(--arrow-w) * 0.222) 100%,
+      0 100%
+    );
+    animation: mh-sweep 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+
+  .masthead-title {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 4.069%;
+    justify-content: center;
+    width: 68.9%;
+    color: #fff;
+  }
+
+  .masthead-title .t-display-lg {
+    font-size: min(67px, calc(100cqw * 67 / 688));
+    line-height: min(59px, calc(100cqw * 59 / 688));
+  }
+
+  .masthead-title .t-display-md {
+    font-size: min(45px, calc(100cqw * 45 / 688));
+    line-height: min(45px, calc(100cqw * 45 / 688));
+  }
+
+  .masthead-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+  }
+
+  .masthead-sub {
+    padding-right: 0;
+    font-family: var(--font-display);
+    font-size: 34px;
+    font-stretch: 75%;
+    font-weight: 900;
+    line-height: 34px;
+  }
+
+  .masthead-shop {
+    width: 260px;
+  }
+
+  .masthead-down {
+    display: none;
+  }
+
+  .masthead-offers {
+    flex: none;
+    width: calc(min(688px, 47.7778vw) + max(0px, (100vw - 1440px) / 2));
+    padding-right: max(0px, (100vw - 1440px) / 2);
+  }
+
+  .masthead-cards {
+    flex: 1 1 0;
+    min-height: 0;
+  }
+
+  .offer-card {
+    min-height: 0;
+  }
+
+  .offer-text {
+    justify-content: space-between;
+    padding: 16px 0 24px 24px;
+  }
+
+  .offer-title {
+    font-size: 34px;
+    line-height: 34px;
+  }
+
+  .offer-sub {
+    margin-top: 16px;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .offer-cta {
+    bottom: 24px;
+  }
+
+  .offer-media {
+    width: 248px;
+  }
+
+  .offer-art-crop {
+    --art-top: 22px;
+    --art-w: 172px;
+    --art-h: 352px;
+  }
+
+  .offer-art-whole {
+    --art-top: 24px;
+    --art-w: 116px;
+    --art-h: 240px;
+  }
+
+  .offer-art-accessory {
+    --art-top: 28px;
+    --art-w: 100px;
+    --art-h: 250px;
+  }
+
+  .masthead-actions {
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+    padding: 16px 24px;
+    border-top: 0;
+    background: var(--muted);
+  }
+
+  .masthead-actions .btn {
+    flex: none;
+    min-height: 56px;
+    font-size: 13px;
+  }
+
+  /* Hovering or focusing an offer opens it up and reveals its button. */
+  .offer-card:focus-visible {
+    flex-grow: 1.6;
+  }
+
+  .offer-card:focus-visible .offer-fill,
+  .offer-card:focus-visible .offer-cta {
+    opacity: 1;
+  }
+
+  .offer-card:focus-visible .offer-text {
+    padding-bottom: 64px;
+  }
+
+  .offer-card:focus-visible .offer-sub {
+    color: #fff;
+  }
+}
+
+@media (min-width: 1024px) and (hover: hover) {
+  .offer-card:hover {
+    flex-grow: 1.6;
+  }
+
+  .offer-card:hover .offer-fill,
+  .offer-card:hover .offer-cta {
+    opacity: 1;
+  }
+
+  .offer-card:hover .offer-text {
+    padding-bottom: 64px;
+  }
+
+  .offer-card:hover .offer-sub {
+    color: #fff;
+  }
+}
+
+@media (min-width: 1440px) {
+  .offer-title {
+    font-size: 45px;
+    line-height: 45px;
+  }
+}
+
+/* ---------- Tile carousel ---------- */
+
+.tiles {
+  position: relative;
+  width: 100%;
+}
+
+.tiles-viewport {
+  display: flex;
+  padding: 3px 0;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+
+.tiles-viewport::-webkit-scrollbar {
+  display: none;
+}
+
+.tile {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  width: 200px;
+  height: 260px;
+  padding: 24px 16px;
+  background: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--ink-line);
+  color: #fff;
+  scroll-snap-align: start;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.tile + .tile {
+  margin-left: -1px;
+}
+
+.tiles-arrow {
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 88px;
+  background: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--ink-line);
+  color: #fff;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.tiles-arrow:focus-visible {
+  box-shadow: inset 0 0 0 3px var(--green);
+  outline: none;
+}
+
+.tiles-arrow-prev {
+  left: 0;
+}
+
+.tiles-arrow-next {
+  right: 0;
+}
+
+@media (min-width: 768px) {
+  .tile {
+    width: 400px;
+    height: 310px;
+    padding: 32px 24px;
+  }
+
+  .tiles-arrow {
+    display: flex;
+  }
+
+  .tiles-arrow[hidden] {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  .tile {
+    padding: 48px 32px;
+  }
+}
+
+@media (hover: hover) {
+  .tile:hover,
+  .tiles-arrow:hover {
+    background: var(--green);
+    color: var(--ink);
+  }
+}
+
+/* ---------- Arrow block ---------- */
+
+/* A panel with a point: downwards on small screens, to the right on large ones. */
+.arrow-block {
+  padding: 24px 24px 134px;
+  background: var(--canvas);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 110px), 50% 100%, 0 calc(100% - 110px));
+  color: var(--ink);
+  text-align: center;
+}
+
+@media (min-width: 1024px) {
+  .arrow-block {
+    padding: 24px 134px 24px 24px;
+    clip-path: polygon(0 0, calc(100% - 110px) 0, 100% 50%, calc(100% - 110px) 100%, 0 100%);
+    text-align: left;
+  }
+}
+
+/* ---------- Payment methods ---------- */
+
+.pay-methods {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.pay-method {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 104px;
+  padding: 16px 12px;
+  border-radius: 16px;
+  background: #fff;
+  color: var(--ink);
+  text-align: center;
+}
+
+.pay-method-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  width: 100%;
+}
+
+.pay-method-name {
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+@media (min-width: 640px) {
+  .pay-methods {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 560px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .pay-methods {
+    flex: none;
+    width: 560px;
+    max-width: none;
+  }
+}
+
+/* ---------- Signposts ---------- */
+
+.signposts {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.signpost {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 16px;
+  background: var(--paper);
+  box-shadow: inset 0 0 0 1px var(--ink);
+}
+
+.signpost + .signpost {
+  margin-top: -1px;
+}
+
+.signpost-heading {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-stretch: 75%;
+  font-weight: 900;
+  line-height: 17px;
+}
+
+.signpost-foot {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Stretches the button's link over the whole card. */
+.signpost-link::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.signpost-tag {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .signpost-heading {
+    font-size: 22px;
+    line-height: 22px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .signposts {
+    flex-direction: row;
+  }
+
+  .signpost {
+    flex: 1 1 0;
+    align-items: center;
+    gap: 0;
+    height: 450px;
+    padding: 24px;
+  }
+
+  .signpost + .signpost {
+    margin-top: 0;
+    margin-left: -1px;
+  }
+
+  .signpost-heading {
+    display: flex;
+    flex: 1 1 0;
+    align-items: center;
+    font-size: 34px;
+    line-height: 34px;
+    text-align: center;
+  }
+
+  .signpost-foot {
+    justify-content: center;
+  }
+
+  .signpost-tag {
+    position: absolute;
+    bottom: 127px;
+    left: 50%;
+    display: block;
+    width: 52.68px;
+    height: 64px;
+    margin-left: -26.34px;
+    background: var(--ink);
+    clip-path: polygon(0 0, 100% 0, 100% 59.42%, 50% 100%, 0 59.42%);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+
+  .signpost:focus-within .signpost-tag {
+    opacity: 1;
+  }
+}
+
+@media (min-width: 1024px) and (hover: hover) {
+  .signpost:hover .signpost-tag {
+    opacity: 1;
+  }
+}
+
+/* ---------- Accessory category cards ---------- */
+
+.accessory-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  min-height: 200px;
+  padding: 24px;
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+a.accessory-card:hover {
+  background: var(--green);
+}
+
+a.accessory-card:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.accessory-card-lg {
+  min-height: 240px;
+  padding: 32px;
+}
+
+.accessory-card-title {
+  font-family: var(--font-display);
+  font-stretch: 75%;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.accessory-card-blurb {
+  flex: 1;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+a.accessory-card:hover .accessory-card-blurb {
+  color: var(--ink);
+}
+
+.accessory-card-cta {
+  margin-top: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (min-width: 1024px) {
+  .accessory-card-title {
+    font-size: 22px;
+  }
+}
+
+/* ---------- Footer pattern ---------- */
+
+/* Rows of arrows, alternating direction; each tile is 256x128 and centred on the page. */
+.footer-pattern {
+  height: 256px;
+  background-color: var(--canvas);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 128'%3E%3Cpath fill='%23181818' d='M256 0H96L64 32l32 32h160zM0 64h160l32 32-32 32H0z'/%3E%3C/svg%3E");
+  background-position: calc(50% + 128px) 0;
+  background-size: 256px 128px;
+}
