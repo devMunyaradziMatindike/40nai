@@ -56,6 +56,8 @@ class FinanceSeeder extends Seeder
                 'description' => $phone->name,
                 'quantity' => 1,
                 'unit_price' => $phone->price_usd,
+                // Explicit: DatabaseSeeder uses WithoutModelEvents, so SaleItem's saving hook won't set this.
+                'line_total' => round((float) $phone->price_usd * 1, 2),
             ]);
         }
 
